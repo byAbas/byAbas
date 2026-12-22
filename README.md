@@ -54,37 +54,6 @@ I am a **Senior Frontend Engineer** building performance-critical React applicat
 - **Build & quality** — Vite pipelines with vendor splitting, pre-commit linting, and automated regression checks.
 - **Accessibility & standards** — WCAG 2.2 AA conformance and Core Web Vitals for high-traffic public-sector services.
 
-## 💼 Professional Experience
-
-### Senior Frontend Engineer · Limestone Digital (Contract)
-*2024 - Present*
-
-- Building production features for a large-scale government migration and visa platform.
-- Contributing to frontend architecture and refactoring legacy code, resolving ~90 maintainability and duplication issues flagged by SonarQube.
-- Delivering interfaces meeting WCAG 2.2 AA and Core Web Vitals standards required for high-traffic public-sector services.
-- Driving an AI-assisted development workflow, encoding project conventions and reviewing all generated code before merge.
-
-### Senior Frontend Engineer · Whirr Crew (Contract)
-*2023 - 2025*
-
-- Owned the frontend for one of three internal logistics platforms for Tesco, as primary developer in a 16-person team.
-- Architected a feature-based module structure with isolated API layers, adopted across all three applications.
-- Designed and shipped a reusable QueryTable component standardising how teams render operational data.
-
-### Senior Frontend Engineer · Vollou (Contract)
-*2024 - 2026*
-
-- Owned the entire frontend as sole engineer, delivering 3 dashboards, 28 API integrations, and Firebase authentication from scratch.
-- Designed a factory-based hook architecture for unified data fetching with session-persisted caching.
-- Implemented virtualised track lists and Mapbox venue mapping, cutting render time by ~40% on large datasets.
-
-## 🌐 Connect with Me
-
-- **My Personal Website:** [abasturabli.com](https://abasturabli.com)
-- **Email:** [me@abasturabli.com](mailto:me@abasturabli.com)
-- **LinkedIn:** [My LinkedIn Profile](https://www.linkedin.com/in/turabli/)
-
-## 📫 Get in Touch
 
 I am always open to discussing new projects, creative ideas, or opportunities to be part of your vision. Feel free to reach out via [email](mailto:me@abasturabli.com) or through my social channels above.
 
